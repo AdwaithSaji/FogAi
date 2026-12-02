@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/readme/banner.svg" alt="FogAI: IoT sensors, a fog node that decides locally, and the cloud" width="100%" />
@@ -5,6 +6,7 @@
 <br />
 
 **Intelligent fog computing for real-time IoT.**
+
 A low-latency, AI-driven fog architecture for real-time decision-making in smart manufacturing, with a working simulation and live dashboard.
 
 <br />
@@ -14,6 +16,9 @@ A low-latency, AI-driven fog architecture for real-time decision-making in smart
 ![NumPy](https://img.shields.io/badge/NumPy-0b1620?style=flat-square&logo=numpy&logoColor=22d3ee)
 ![Rich](https://img.shields.io/badge/Rich-terminal%20UI-0b1620?style=flat-square&logoColor=22d3ee)
 ![LaTeX](https://img.shields.io/badge/Paper-IEEE%20LaTeX-0b1620?style=flat-square&logo=latex&logoColor=22d3ee)
+[![IEEE Xplore](https://img.shields.io/badge/IEEE%20Xplore-Published-0b1620?style=flat-square&logo=ieee&logoColor=22d3ee)](https://ieeexplore.ieee.org/document/11736342/)
+
+<br />
 
 [Overview](#overview) · [Dashboard](#live-dashboard) · [Architecture](#architecture) · [Decision engine](#decision-engine) · [Simulation](#simulation) · [Results](#results) · [Run it](#running-it) · [Paper](#paper)
 
@@ -171,9 +176,32 @@ FogAi/
 
 ## Paper
 
-[`paper/`](paper) holds the LaTeX source of the conference paper *FogAI: A Lightweight Hybrid Decision Engine for Low-Latency Safety-Critical Processing in Industrial IoT Fog Nodes* by Adwaith Sajikumar and Dr. G Naveen Sundhar, written for ICNCCom 2026 in IEEE conference format. The conference paper was accepted and presented; proceedings are pending. A journal extension of this work is a separate, private research archive.
+The research behind FogAI has been accepted, presented at ICNCCom 2026, and published in the conference proceedings on IEEE Xplore.
+
+**FogAI: A Lightweight Hybrid Decision Engine for Low-Latency Safety-Critical Processing in Industrial IoT Fog Nodes**
+
+| Publication details | |
+| --- | --- |
+| Authors | Adwaith Sajikumar and Dr. G Naveen Sundhar |
+| Conference | ICNCCom 2026 |
+| Publisher | IEEE |
+| Publication status | Published |
+| IEEE Xplore Document ID | 11736342 |
+| Research paper | [Read on IEEE Xplore](https://ieeexplore.ieee.org/document/11736342/) |
+
+<p align="center">
+  <a href="https://ieeexplore.ieee.org/document/11736342/">
+    <img src="https://img.shields.io/badge/IEEE%20Xplore-Read%20Research%20Paper-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="Read the FogAI research paper on IEEE Xplore" />
+  </a>
+</p>
+
+### Paper source
+
+[`paper/`](paper) holds the LaTeX source of the conference paper, written in IEEE conference format.
 
 To build it, install a TeX distribution with the `IEEEtran` class, then from `paper/` run `compile.bat` (or `pdflatex`, `bibtex`, `pdflatex`, `pdflatex` on `fogai_icnccom2026`).
+
+A journal extension of this work is a separate, private research archive.
 
 ## Scope and limitations
 
@@ -185,5 +213,11 @@ To build it, install a TeX distribution with the `IEEEtran` class, then from `pa
 ---
 
 <div align="center">
+
 <sub>FogAI · Final Year Project · AI / IoT / Fog Computing / Smart Manufacturing</sub>
+
+<br />
+
+<sub>Published in IEEE Xplore · ICNCCom 2026</sub>
+
 </div>
